@@ -1,6 +1,6 @@
 # Nitro Fuel Lab website
 
-Static site: Astro, published to https://nitro-fuel-lab.github.io by GitHub Actions on every push to `main`.
+Static site: Astro, published to https://nitrofuellab.github.io by GitHub Actions on every push to `main`.
 
 - `npm run build` type-checks, validates all content, builds and checks internal links. Run it before every commit. `npm test` covers `scripts/`.
 - Content lives in `src/content`, one file per item. Rules for each type are in `src/content.config.ts`. A change there must also be made in `.pages.yml`, which holds the web forms.

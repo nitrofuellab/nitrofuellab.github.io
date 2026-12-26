@@ -1,6 +1,6 @@
 # Website Nitro Fuel Lab
 
-Địa chỉ: https://nitro-fuel-lab.github.io
+Địa chỉ: https://nitrofuellab.github.io
 
 Nội dung nằm trong `src/content`, mỗi bài báo, thành viên hay sự kiện là một tệp riêng. Khi nhánh `main` thay đổi, GitHub tự kiểm tra rồi đăng lại trang. Nếu nội dung sai định dạng, bản mới không được đăng và bản cũ vẫn chạy.
 
@@ -15,7 +15,7 @@ Tên bài, tác giả, tạp chí và ngày được lấy từ Crossref. Bài �
 
 ### 2. Nhắn Claude Code
 
-Mở [claude.ai/code](https://claude.ai/code), chọn kho `Nitro-Fuel-Lab.github.io` rồi nhắn, ví dụ:
+Mở [claude.ai/code](https://claude.ai/code), chọn kho `nitrofuellab/nitrofuellab.github.io` rồi nhắn, ví dụ:
 
 - “Thêm bài DOI 10.xxxx/xxxx, đánh dấu nổi bật”
 - “Thêm seminar ngày 12/3/2027 tại phòng A1, người trình bày là …”
